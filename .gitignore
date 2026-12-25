@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Office temporary/lock files
+~$*.xlsx
+~$*.docx
+*.tmp
+
+# Local output (keep bundled example outputs force-added if needed)
+dist/
+build/
+*.log
